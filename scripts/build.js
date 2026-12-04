@@ -60,7 +60,45 @@ function readSite(contentDir, siteUrlOverride) {
     throw new BuildError([`content/site.json: "url" must be the site's full address, e.g. "https://example.com" (got ${JSON.stringify(raw)})`]);
   }
   const base = url.pathname.replace(/\/+$/, '');
-  return { tags: site.tags, siteUrl: url.origin + base, base };
+
+  const redirects = site.redirects || {};
+  if (typeof redirects !== 'object' || Array.isArray(redirects)) {
+    throw new BuildError(['content/site.json: "redirects" must map old recipe slugs to new ones, e.g. { "old-name": "new-name" }']);
+  }
+  return { tags: site.tags, siteUrl: url.origin + base, base, redirects };
+}
+
+/* Problems with the redirects in site.json: each old slug must be free, each target a real recipe. */
+function checkRedirects(redirects, recipes) {
+  const slugs = new Set(recipes.map((r) => r.slug));
+  const problems = [];
+  for (const [from, to] of Object.entries(redirects)) {
+    if (slugs.has(from)) problems.push(`content/site.json: redirect "${from}" points away from a recipe that still exists (content/recipes/${from}.md)`);
+    if (!slugs.has(to)) problems.push(`content/site.json: redirect "${from}" points to "${to}", which is not a recipe (no content/recipes/${to}.md)`);
+  }
+  return problems;
+}
+
+// A tiny page at an old recipe URL that sends the browser (and search engines) to the new one.
+// The link is relative (../<new>/) so it also works in the local preview and under a base path.
+function redirectPage(slug, canonical) {
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  const h = esc(`../${slug}/`);
+  const c = esc(canonical);
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<link rel="canonical" href="${c}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=${h}">
+</head>
+<body>
+<p>This recipe has moved to <a href="${h}">${h}</a>.</p>
+</body>
+</html>
+`;
 }
 
 /* Parses every recipe. Returns { recipes, problems } with recipes sorted A to Z by title. */
@@ -148,6 +186,7 @@ function build(opts = {}) {
 
   const site = readSite(contentDir, opts.siteUrl || process.env.SITE_URL);
   const { recipes, problems } = loadRecipes(contentDir, staticDir, site.tags);
+  problems.push(...checkRedirects(site.redirects, recipes));
   if (problems.length) throw new BuildError(problems);
 
   const tags = site.tags
@@ -189,6 +228,10 @@ function build(opts = {}) {
   for (const tag of tags) write(outDir, `tags/${tag.slug}/index.html`, templates.tagPage(ctx, tag));
   for (const r of recipes) {
     write(outDir, `r/${r.slug}/index.html`, templates.recipePage(ctx, r, qrSvg(`${site.siteUrl}/r/${r.slug}/`)));
+  }
+  // Old URLs of merged or renamed recipes (printed QR codes, bookmarks) keep working.
+  for (const [from, to] of Object.entries(site.redirects)) {
+    write(outDir, `r/${from}/index.html`, redirectPage(to, `${site.siteUrl}/r/${to}/`));
   }
 
   const index = recipes.map((r) => ({

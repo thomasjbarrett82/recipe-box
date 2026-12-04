@@ -3,7 +3,7 @@
 ## Recipe Data
 
 - Tags: Breakfast, Vegetarian
-- Source: the kitchn
+- Source: The Kitchn
 - Emoji: 🧇
 - Serves: 8
 

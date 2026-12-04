@@ -57,7 +57,7 @@ Total: 5 h
 7. Transfer the chicken to the wire rack in oven
 8. Bake in the oven until the chicken is fully cooked
 9. For extra-crispy chicken, place in the fridge for 1-12 hours after baking
-10. Re-fry with 400-degree oil until crispy
+10. Re-fry in 205 °C (400 °F) oil until crispy
 
 ## Nutrition
 

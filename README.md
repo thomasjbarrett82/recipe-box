@@ -42,6 +42,7 @@ The build checks every file, and any problem stops it with the file and line num
   - If the site lives under a path, such as a GitHub Pages project site (`https://<user>.github.io/recipe-box`), include the path. Every link on the site then includes it, and the local preview serves the site under the same path.
   - A `SITE_URL` environment variable overrides it for one build.
 - `tags` is the allowed tag list, in chip order.
+- `redirects` maps old recipe file names to the recipe that replaced them (`"crockpot-pot-roast": "pot-roast"`), so old links and printed QR codes keep working after a recipe is renamed, merged or removed. The build fails if a target recipe doesn't exist.
 
 ## Publishing
 

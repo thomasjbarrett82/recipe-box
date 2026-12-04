@@ -3,7 +3,9 @@
 One recipe per file in `content/recipes/`, plain Markdown only. The file name is the recipe's
 permanent URL: `wild-rice-soup.md` becomes `/r/wild-rice-soup/`. There is no separate slug field.
 Use only lowercase letters, numbers and hyphens, and don't rename a file after publishing:
-old links would land on the "Page not found" page unless a redirect is added.
+old links would land on the "Page not found" page unless a redirect is added. To rename, merge or
+remove a recipe, add `"old-name": "new-name"` to `redirects` in `content/site.json`; the old URL
+then sends visitors to the new recipe.
 
 Check your files with `npm run check` (or preview the site with `npm run dev`). If anything is
 wrong, it lists every problem with the file name and line number, and nothing is built.

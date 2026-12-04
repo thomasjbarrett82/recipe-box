@@ -41,7 +41,7 @@ Total: 6 h 15 min
 ### Directions
 
 1. Heat oil in pan
-2. Sautee chicken on both sides until browned, remove and cube
+2. Sauté chicken on both sides until browned, remove and cube
 3. Add chicken and remaining ingredients to crockpot
 4. Cover and cook on LOW for 6-7 hours
 

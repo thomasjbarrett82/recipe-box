@@ -31,7 +31,7 @@ Total: 45 min
 - 480 ml (2 cups) chicken stock
 - 395 g (14 oz) tomatoes, diced
 - 395 g (14 oz) cannellini beans, rinsed
-- 480 ml (2 cups) Baby spinach, shreddedb
+- 480 ml (2 cups) Baby spinach, shredded
 
 ## Method
 
@@ -42,7 +42,7 @@ Total: 45 min
 ### Directions
 
 1. Heat EVOO in pot
-2. Cook turkey until browned and crumlbed, remove and set aside
+2. Cook turkey until browned and crumbled, remove and set aside
 3. Add onion, carrots, celery to pan and cook for 5 minutes
 4. Add zucchini, herbs, and black pepper and cook for 2-3 minutes
 5. Add stock, tomatoes, beans

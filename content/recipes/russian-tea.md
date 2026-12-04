@@ -3,13 +3,14 @@
 ## Recipe Data
 
 - Tags: Drink, Quick, Holiday, Favorite
+- Source: Grandma Millie's version from Judy Munson
 - Image: /images/russian-tea.jpg
 - Emoji: 🫖
 - Serves: 28
 
 ## Description
 
-A spiced instant tea mix with Tang, lemonade, cinnamon, allspice and cloves. Stir a spoonful into hot water.
+A spiced instant tea mix with Tang, lemonade, cinnamon, allspice and cloves, plus Grandma Millie's nutmeg version. Stir a spoonful into hot water.
 
 ## Cook Times
 
@@ -20,22 +21,29 @@ Total: 5 min
 
 - 240 ml (1 cup) white sugar
 - 480 ml (2 cups) Tang
-- 120 ml (½ cup) unsweetened ice tea mix
+- 120 ml (½ cup) unsweetened ice tea mix or instant black tea
 - 1 pkg. unsweetened lemonade mix
 - 5 ml (1 tsp) ground cinnamon
+
+### Russian Tea spices
+
 - 5 ml (1 tsp) ground allspice
 - 2.5 ml (½ tsp) ground cloves
+
+### Grandma Millie's spices
+
+- 1.25 ml (1/4 tsp) nutmeg
 
 ## Method
 
 ### Prep
 
-1. Mix all ingredients in airtight container
+1. Mix all ingredients, with one set of spices, in airtight container
 2. Can be stored for several months
 
 ### Directions
 
-1. Mix 15 ml (3 tsp) of mix in 240 ml (1 cup) of boiling water
+1. Mix 15 ml (3 tsp) of mix, or to taste, in 240 ml (1 cup) of boiling water
 
 ## Nutrition
 

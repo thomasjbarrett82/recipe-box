@@ -29,7 +29,7 @@ Total: 20 min
 
 ### Prep
 
-1. Heat the oven to 400
+1. Heat the oven to 205 °C (400 °F)
 
 ### Directions
 

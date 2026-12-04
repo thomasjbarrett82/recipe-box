@@ -53,7 +53,7 @@ Total: 1 h 50 min
 2. In a large bowl, stir together the dry ingredients
 3. Combine the wet into the dry
 4. Pour into a greased 9x13 pan
-5. Bake at 350 for 30 minutes
+5. Bake at 175 °C (350 °F) for 30 minutes
 6. Remove and let cool completely
 
 ### Frosting

@@ -3,7 +3,7 @@
 ## Recipe Data
 
 - Tags: Main, Minnesota
-- Source: All Recipes
+- Source: Allrecipes
 - Image: /images/chicken-zucchini-rice-hotdish.jpg
 - Emoji: 🥒
 - Serves: 8

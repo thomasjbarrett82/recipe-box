@@ -22,7 +22,7 @@ Total: 40 min
 - 455–905 g (1–2 lb) pork chops (not thick cut)
 - Salt & pepper
 - 15 ml (1 tbsp) EVOO
-- 480 ml (2 cups) rice, rins
+- 480 ml (2 cups) rice, rinsed
 - 720 ml (3 cups) water (3.5 for brown rice)
 - 1 can cream of mushroom soup
 - 1 can French-cut green beans

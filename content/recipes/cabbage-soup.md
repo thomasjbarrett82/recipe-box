@@ -46,7 +46,7 @@ Total: 55 min
 
 1. Sauté garlic & onion with oil
 2. Add carrots, celery, and bell peppers and cook for 5 minutes
-3. Add remaining ingredients, except for lemon juic
+3. Add remaining ingredients, except for lemon juice
 4. Bring to a boil and drop to a simmer for 20-30 minutes
 5. Add lemon juice
 6. Add salt and pepper, to taste

@@ -2,22 +2,24 @@
 
 ## Recipe Data
 
-- Tags: Main, Spicy, High fiber
+- Tags: Main, Stew, Spicy, High fiber
 - Image: /images/shrimp-boil.jpg
 - Emoji: 🦐
 - Serves: 8
 
 ## Description
 
-Shrimp, sausage, corn, potatoes, mushrooms and green beans boiled in an Old Bay, citrus and garlic broth.
+Shrimp, sausage, corn and potatoes boiled in an Old Bay broth: a big version with citrus, garlic, mushrooms and green beans, and a simpler Frogmore stew (Lowcountry boil) cooked in beer with crab legs.
 
 ## Cook Times
 
-Prep: 20 min
-Cook: 45 min
+Prep: 15–20 min
+Cook: 40–45 min
 Total: 1 h 5 min
 
 ## Ingredients
+
+### Shrimp boil
 
 - 1 head garlic, unpeeled
 - 4 bay leaves
@@ -34,22 +36,43 @@ Total: 1 h 5 min
 - 905 g (2 lb) smoked or Andouille sausage, sliced
 - 905 g (2 lb) uncooked tail-on shrimp (Can also use whole crabs or crawfish)
 
+### Frogmore stew (serves 10)
+
+- 3.8 L (4 quarts) water
+- 1 bottle beer
+- 180 ml (¾ cup) Old Bay or other seafood seasoning
+- 905 g (2 lb) red potatoes, diced
+- 905 g (2 lb) spicy sausage, chopped
+- 12 ears corn, husked and quartered
+- 905 g (2 lb) large shrimp, peeled & deveined, tails removed
+- 905 g (2 lb) crab legs or other desired seafood
+
 ## Method
 
-### Prep
+### Shrimp boil
 
 1. Fill a very large pot 1/3 full of water over high heat
+2. Add garlic, bay leaves, seasonings, oranges, lemons, and potatoes to pot
+3. Bring to boil and simmer covered for 20 minutes
+4. Add corn, onions, mushrooms, green beans
+5. Cook for another 15 minutes
+6. Add sausage and shrimp
+7. Cook for 5-10 minutes until shrimp is cooked (don’t go too long)
+8. Drain well
+9. Spread parchment paper in large sheet pan and pour everything into pan for serving
 
-### Directions
+### Frogmore stew
 
-1. Add garlic, bay leaves, seasonings, oranges, lemons, and potatoes to pot
-2. Bring to boil and simmer covered for 20 minutes
-3. Add corn, onions, mushrooms, green beans
-4. Cook for another 15 minutes
-5. Add sausage and shrimp
-6. Cook for 5-10 minutes until shrimp is cooked (don’t go too long)
-7. Drain well
-8. Spread parchment paper in large sheet pan and pour everything into pan for serving
+1. Heat water, beer, and Old Bay in large pot until boiling
+2. Add potatoes and cook 15 minutes
+3. Add sausage and cook for 5 minutes
+4. Add corn and cook for 10 minutes
+5. Add seafood and cook for 5 minutes, until done
+6. Drain and serve
+
+## Notes
+
+Nutrition is for the shrimp boil. The Frogmore stew is about 565 kcal, 41 g protein, 41 g carbohydrates, 27 g fat and 4 g fiber per 1/10 of the pot.
 
 ## Nutrition
 

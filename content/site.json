@@ -1,6 +1,25 @@
 {
-  "$comment": "url: the public address of the site, used for share links, QR codes and Open Graph tags. A path is allowed (https://you.github.io/recipe-box) and all links will include it. tags: the controlled tag list. Order here is the chip order on the site: course, then time, cooking method, diet and occasion. A recipe tag not listed here fails the build. Tags no recipe uses yet are not shown.",
+  "$comment": "url: the public address of the site, used for share links, QR codes and Open Graph tags. A path is allowed (https://you.github.io/recipe-box) and all links will include it. tags: the controlled tag list. Order here is the chip order on the site: course, then time, cooking method, diet and occasion. A recipe tag not listed here fails the build. Tags no recipe uses yet are not shown. redirects: old recipe slugs (merged or renamed files) mapped to the recipe that replaced them, so old links and printed QR codes still work.",
   "url": "https://recipes.tbarrett.org",
+  "redirects": {
+    "beef-stew-ip": "beef-stew",
+    "butter-chicken-ip": "butter-chicken",
+    "chicken-wild-rice-hotdish": "wild-rice-hotdish",
+    "crispy-roast-turkey-gravy": "roasted-turkey-and-gravy",
+    "crockpot-pot-roast": "pot-roast",
+    "dutch-oven-pot-roast": "pot-roast",
+    "frogmore-stew": "shrimp-boil",
+    "grandma-millies-tea": "russian-tea",
+    "mac-and-cheese-df": "mac-and-cheese",
+    "mac-and-cheese-gf": "mac-and-cheese",
+    "old-fashioned-pie-dough": "pie-dough",
+    "oven-fried-buffalo-wings": "chicken-wings",
+    "pancakes-allergen-free": "pancakes",
+    "rice-krispie-treats-fancy": "rice-krispie-treats",
+    "split-roasted-turkey": "roasted-turkey-and-gravy",
+    "texas-sheet-cake": "chocolate-sheet-cake",
+    "white-rollout-christmas-cookies": "cut-out-cookies"
+  },
   "tags": [
     "Breakfast",
     "Appetizer",

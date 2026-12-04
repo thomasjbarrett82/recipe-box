@@ -27,7 +27,7 @@ Total: 1 h 55 min
 - 8 g or 10 ml (2 tsp) sugar
 - 5 g or 5 ml (1 tsp)  salt
 - 15 g or 19 ml (1 1/4 tbsp) olive oil
-- 360 g or 720 ml (3 cups) gluten free ap flour (i recommend king arthur or bob’s red mill 1 to 1)
+- 360 g or 720 ml (3 cups) gluten-free A/P flour (I recommend King Arthur or Bob’s Red Mill 1-to-1)
 - Pizza sauce and toppings
 
 ## Method

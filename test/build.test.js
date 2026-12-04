@@ -170,3 +170,34 @@ test('an invalid site URL is reported', (t) => {
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   assert.throws(() => build({ root, siteUrl: 'example.com' }), /"url" must be the site's full address/);
 });
+
+test('redirects in site.json send old recipe URLs to the new ones', (t) => {
+  const root = project((r) => {
+    const file = path.join(r, 'content', 'site.json');
+    const site = JSON.parse(fs.readFileSync(file, 'utf8'));
+    site.redirects = { 'old-wild-rice-soup': 'wild-rice-soup' };
+    fs.writeFileSync(file, JSON.stringify(site));
+  });
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  build({ root, siteUrl: 'https://recipes.example.org' });
+  const html = read(root, 'r/old-wild-rice-soup/index.html');
+
+  assert.match(html, /<meta http-equiv="refresh" content="0; url=\.\.\/wild-rice-soup\/">/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/recipes\.example\.org\/r\/wild-rice-soup\/">/);
+});
+
+test('a redirect to a missing recipe, or away from one that exists, fails the build', (t) => {
+  const root = project((r) => {
+    const file = path.join(r, 'content', 'site.json');
+    const site = JSON.parse(fs.readFileSync(file, 'utf8'));
+    site.redirects = { gone: 'no-such-recipe', 'wild-rice-soup': 'wild-rice-soup' };
+    fs.writeFileSync(file, JSON.stringify(site));
+  });
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  assert.throws(() => build({ root, siteUrl: 'https://recipes.example.org' }), (e) => {
+    assert.ok(e instanceof BuildError);
+    assert.match(e.message, /"gone" points to "no-such-recipe", which is not a recipe/);
+    assert.match(e.message, /"wild-rice-soup" points away from a recipe that still exists/);
+    return true;
+  });
+});

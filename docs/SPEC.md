@@ -43,7 +43,7 @@ A static website of recipes that is:
 | Page | URL | Notes |
 | --- | --- | --- |
 | Home, search | `/` | Search state in query string: `/?q=rice+chicken&tag=Quick`, so searches can be shared. Use `history.replaceState` while typing. |
-| Recipe | `/r/<slug>/` | Slug is the file name without `.md`; there is no slug field. It is permanent; if a file is ever renamed, add a redirect or old links reach the 404 page. |
+| Recipe | `/r/<slug>/` | Slug is the file name without `.md`; there is no slug field. It is permanent; if a file is ever renamed or merged away, add it to `redirects` in `content/site.json` (the build writes a small redirect page at the old URL) or old links reach the 404 page. |
 | Tag | `/tags/<tag-slug>/` | Tag slug is the lowercase, hyphenated tag name: `Minnesota` → `minnesota`. |
 | All tags | `/tags/` | Not separately designed; reuse the tag page header and chip row (see reference). |
 | Search index | `/search-index.json` | Generated at build time. See section 6. |

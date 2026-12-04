@@ -54,7 +54,7 @@ Total: 1 h 50 min
 7. Release pressure
 8. Stir in rice, fish sauce, and Worcestershire
 9. Cover and cook on high pressure for 10 minutes
-10. Release presure
+10. Release pressure
 11. Add peas and beans and cook until warmed through
 12. Serve
 

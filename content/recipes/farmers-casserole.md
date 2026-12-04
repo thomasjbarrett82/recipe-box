@@ -34,7 +34,7 @@ Total: 1 h 5 min
 ### Prep
 
 1. The night prior, grease 9x13 baking dish
-2. Before cooking, heat oven to 350
+2. Before cooking, heat oven to 175 °C (350 °F)
 
 ### Directions
 

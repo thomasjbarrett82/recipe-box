@@ -37,7 +37,7 @@ Total: 1 h 35 min
 
 1. Add extract to milk
 2. Slowly add the powdered sugar until a firm dough forms
-3. Roll out on parch paper
+3. Roll out on parchment paper
 4. Cut into discs
 5. Freeze until firm (~20 minutes)
 6. Use double boiler to melt chocolate and shortening

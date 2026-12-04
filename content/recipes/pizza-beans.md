@@ -29,7 +29,7 @@ Total: 50 min
 - 795 g (28 oz) pizza or pasta sauce
 - 795 g (28 oz) canned white beans, drained and rinsed
 - 480 ml (2 cups) mozzarella cheese
-- Toppings (olives, picled veggies, pepperoni, etc.)
+- Toppings (olives, pickled veggies, pepperoni, etc.)
 - Parmesan
 
 ## Method

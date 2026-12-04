@@ -23,7 +23,7 @@ Total: 35 min
 - 30 ml (2 tbsp) EVOO
 - 455 g (1 lb) potatoes, diced
 - 455 g (1 lb) green beans
-- 4 garlic cloves, miced
+- 4 garlic cloves, minced
 - 1 inch ginger, minced
 - 1 jalapeno, minced
 - 120 ml (1/2 cup) water

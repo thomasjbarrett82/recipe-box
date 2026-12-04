@@ -46,7 +46,7 @@ Total: 35 min
 6. Cook mushrooms and garlic for 5 minutes, stirring occasionally
 7. Season liberally with salt & pepper
 8. Remove from pan and add to chicken
-9. Melt butter in pa
+9. Melt butter in pan
 10. Add cream and bring to a slow boil over medium heat
 11. Add small handfuls of Parmesan to sauce, stirring constantly and waiting for cheese to melt before adding more
 12. Pour over pasta

@@ -39,7 +39,7 @@ Total: 5 h
 ### Meringue
 
 - 4 large egg whites
-- 1.25 ml (¼ tsp) cream of tarter OR white vinegar
+- 1.25 ml (¼ tsp) cream of tartar OR white vinegar
 - 90 ml (6 tbsp) sugar
 - 2.5 ml (½ tsp) vanilla extract
 
@@ -59,7 +59,7 @@ Total: 5 h
 5. Remove from heat and whisk in butter and vanilla
 6. Pour filling into crust and set aside
 7. In mixing bowl beat egg whites until foamy
-8. Add cream of tarter and sugar, continue mixing until stiff peaks form
+8. Add cream of tartar and sugar, continue mixing until stiff peaks form
 9. Gently fold in the vanilla extract and spread mixture over pie filling
 10. Sprinkle with reserved crumbs and bake for 12-15 mins until lightly browned
 11. Chill in fridge for at least 4 hours before serving

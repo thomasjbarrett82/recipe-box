@@ -2,7 +2,7 @@
 
 ## Recipe Data
 
-- Tags: Main, Favorite
+- Tags: Main, Instant Pot, Favorite
 - Source: Two Sleevers
 - Image: /images/butter-chicken.jpg
 - Emoji: 🍛
@@ -10,12 +10,13 @@
 
 ## Description
 
-Chicken thighs simmered in a spiced tomato sauce, finished with butter, cream and garam masala, with broccoli.
+Chicken thighs simmered on the stovetop or pressure-cooked in a spiced tomato sauce, finished with butter, cream and garam masala, with broccoli.
 
 ## Cook Times
 
 Prep: 10 min
-Cook: 40 min
+Stovetop: 40 min
+Instant Pot: 35 min
 Total: 50 min
 
 ## Ingredients
@@ -38,26 +39,36 @@ Total: 50 min
 
 ## Method
 
-### Prep
+### Stovetop
 
 1. Heat large pot over medium heat
+2. Add 15 ml (1 tbsp) EVOO and brown chicken in pot
+3. Remove the chicken to a plate for the next step
+4. Add 15 ml (1 tbsp) EVOO and spices to the pot
+5. Cook for 1 minute until fragrant
+6. Add tomatoes to the pot
+7. Add the chicken back to the pot on top of the tomatoes
+8. Turn down heat to low-medium and cover
+9. Cook for 20-30 minutes until chicken is cooked through
 
-### Directions
+### Instant Pot
 
-1. Add 15 ml (1 tbsp) EVOO and brown chicken in pot
-2. Remove the chicken to a plate for the next step
-3. Add 15 ml (1 tbsp) EVOO and spices to the pot
-4. Cook for 1 minute until fragrant
-5. Add tomatoes to the pot
-6. Add the chicken back to the pot on top of the tomatoes
-7. Turn down heat to low-medium and cover
-8. Cook for 20-30 minutes until chicken is cooked through
-9. Remove chicken and set aside to rest
-10. Add butter, cream, garam masala to sauce
-11. Blend sauce with an immersion blender, or mash it
-12. Rough chop the chicken and add it back to the sauce
-13. Add broccoli and let sit for a few mins to warm up
-14. Serve over rice or veggies
+1. Heat IP on saute
+2. Add 15 ml (1 tbsp) EVOO and brown the chicken
+3. Remove chicken and set to the side
+4. Add 15 ml (1 tbsp) EVOO and spices, cook until fragrant
+5. Stir in tomatoes and put chicken thighs on top
+6. Close lid and cook on high pressure for 10 mins
+7. Natural release for 10 mins before opening
+
+### Finish (either method)
+
+1. Remove chicken and set aside to rest
+2. Add butter, cream, garam masala to sauce
+3. Blend sauce with an immersion blender, or mash it
+4. Rough chop the chicken and add it back to the sauce
+5. Add broccoli and let sit for a few mins to warm up
+6. Serve over rice or veggies
 
 ## Nutrition
 

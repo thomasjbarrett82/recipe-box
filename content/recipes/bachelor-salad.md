@@ -54,7 +54,7 @@ Total: 50 min
 3. Heat 15 ml (1 tbsp) oil in pan and caramelize the onions
 4. Season steaks with salt & pepper & a little oil
 5. Grill steaks for 7 minutes per side, until medium-rare
-6. Lest rest for 5 minutes before cubing
+6. Let rest for 5 minutes before cubing
 7. Toss lettuce, tomatoes, cheese, potatoes, onions, and steak together
 8. Coat with dressing and serve
 

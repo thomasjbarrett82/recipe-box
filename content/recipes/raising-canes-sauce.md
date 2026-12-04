@@ -3,7 +3,7 @@
 ## Recipe Data
 
 - Tags: Side
-- Source: copykat
+- Source: CopyKat Recipes
 - Image: /images/raising-canes-sauce.jpg
 - Emoji: 🍗
 - Serves: 13
@@ -20,7 +20,7 @@ Total: 1 h 5 min
 
 ## Ingredients
 
-- 240 ml (1 cup) mayo (Hellman's or Dukes)
+- 240 ml (1 cup) mayo (Hellmann's or Duke's)
 - 120 ml (1/2 cup) Heinz ketchup
 - 15 ml (1 tbsp) + 5 ml (1 tsp) Worcestershire
 - 5 ml (1 tsp) garlic powder

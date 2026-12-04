@@ -25,7 +25,7 @@ Total: 15 min
 - 480 ml (2 cups) Glutino pretzel twists (or other gluten-free variety)
 - 90 ml (6 tbsp) butter (or substitute)
 - 30 ml (2 tbsp) Worcestershire
-- 22.5 ml (1 ½ tbsp) Lowry’s
+- 22.5 ml (1 ½ tbsp) Lawry’s
 - 3.75 ml (¾ tsp) garlic powder
 - 2.5 ml (½ tsp) onion powder
 - 480 ml (2 cups) Act II Butter Lover’s popcorn, popped

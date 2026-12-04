@@ -53,7 +53,7 @@ Total: 1 h 5 min
 1. Fill stock pot with broth and bring to a boil
 2. Add pasta and cook until under al dente
 3. Remove from heat and drain water
-4. Stir chese mixture and egg misture into the pasta
+4. Stir cheese mixture and egg mixture into the pasta
 5. Pour entire mixture into casserole dish
 6. Sprinkle remaining cheddar and colby over the top
 7. Sprinkle crumbs over the top, if using

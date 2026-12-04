@@ -23,7 +23,7 @@ Total: 1 h
 ## Ingredients
 
 - Olive oil, for searing
-- 680g (1½ lbs) hot Italian sausage
+- 680 g (1½ lbs) hot Italian sausage
 - 250g (1 large) onion, grated or minced
 - 20g (5–6 cloves) garlic, minced
 - 1 jar spaghetti sauce (or homemade)
@@ -44,7 +44,7 @@ Total: 1 h
 
 ### Cook
 
-1. Preheat oven to 425°F/220°C
+1. Preheat oven to 220 °C (425 °F)
 2. Heat long drizzle of olive oil in dutch oven over medium-high
 3. Add the sausage and brown it, crumbling as fine as possible until nearly cooked
 4. Add grated onion, minced garlic and cook for 2-3 mins until softened

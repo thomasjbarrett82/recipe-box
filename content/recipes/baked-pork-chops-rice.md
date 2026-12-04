@@ -9,42 +9,50 @@
 
 ## Description
 
-Pork chops baked over rice in a creamy onion and mushroom sauce made with rice milk.
+Pork chops baked over rice in a creamy onion and mushroom sauce.
 
 ## Cook Times
 
-Prep: 15 min
-Bake: 40–45 min
-Total: 1 h
+Prep: 30 min
+Bake: 45 min
+Total: 1 h 15 min
 
 ## Ingredients
 
-- 6 pork chops
-- 720 ml (3 cups) cooked rice
-- 720 ml (3 cups) rice milk
-- 45 ml (3 tbsp) cornstarch
-- 1 pkg dry onion & mushroom soup mix
+- 480 ml (2 cups) uncooked rice
+- 2 cans cream of mushroom soup
+- 1 pkg dry ranch seasoning
+- 2 cups chicken stock
+- EVOO
+- 1 large onion, sliced
+- 6 pork chops, thick cut preferred
+- 1 can fried onions (optional)
 
 ## Method
 
 ### Prep
 
 1. Heat oven to 205 °C (400 °F)
-2. You can steam the rice and prepare the gravy at the same time
-3. Sear the pork chops before placing in rice for extra flavor
-   - Shorten the baking time to 25 minutes
+2. Cook the rice with 2 cups water in a pot or rice cooker
+3. Heat a large heavy pan over medium
+4. Grease a 13x9 casserole dish
 
 ### Directions
 
-1. Mix rice milk, cornstarch, and soup mix in a small pot
-2. Place pot over medium heat
-3. Stir mixture frequently until it reaches a gravy consistency
-4. Remove from heat and fold into the rice, reserving 60 ml (¼ cup) of gravy
-5. Pour rice mixture into a 9”x13” baking dish
-6. Arrange chops evenly in dish, pushing down into the rice
-7. Pour reserved gravy over the chops
-8. Place in the oven and bake for 40-45 minutes, until chops are done
-9. Serve with salt & pepper
+1. Mix soup, seasoning, stock in a bowl for a sauce and set aside
+2. Add EVOO to the pan and cook onions for 5 minutes until starting to brown
+3. Meanwhile, add the cooked rice to the casserole dish
+4. Stir the onions into the sauce
+5. Mix half of the sauce into the rice
+6. Add a little more EVOO to the pan and add half of the pork chops
+7. Sear on one side for 4-5 minutes
+8. Move on top of the rice, seared side up
+9. Repeat with the other half of the pork chops
+10. Spread the remainder of the sauce over the pork chops
+11. Top with fried onions, if using them
+12. Cover with foil and bake for 30 minutes
+13. Remove the foil and bake for another 15-20 minutes until golden brown and bubbly
+14. Remove and let cool for 5 minutes before serving
 
 ## Nutrition
 

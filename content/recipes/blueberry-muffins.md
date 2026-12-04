@@ -25,7 +25,7 @@ Total: 35 min
 - 15 ml (1 tbsp) baking powder
 - 2.5 ml (½ tsp) cinnamon
 - 2.5 ml (½ tsp) nutmeg
-- 360 ml (1 ½ cups) Kellog’s All-Bran Buds cereal
+- 360 ml (1 ½ cups) Kellogg’s All-Bran Buds cereal
 - 300 ml (1 ¼ cups) skim milk
 - 2 egg whites
 - 120 ml (½ cup) honey

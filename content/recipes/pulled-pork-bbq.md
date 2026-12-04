@@ -44,7 +44,7 @@ Total: 14 h 50 min
 1. Place in BBQ smoker at 120 °C (250 °F)
 2. Plan for approximately 1 hour per pound, plus 2 hours for any stall
 3. Cook until internal temp is 91 °C (195 °F)
-4. If necessary, cover with foil and move into oven to cook faster (350)
+4. If necessary, cover with foil and move into oven to cook faster at 175 °C (350 °F)
 5. Remove and let rest for at least 30 minutes before shredding
 
 ## Nutrition

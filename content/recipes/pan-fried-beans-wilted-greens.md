@@ -22,7 +22,7 @@ Total: 25 min
 - 225 g (8 oz) Swiss chard (1/2 bunch)
 - 1 onion, thinly sliced
 - 2 cloves garlic, minced
-- 395 g (14 oz) cannelloni or northern beans, drained and rinsed
+- 395 g (14 oz) cannellini or northern beans, drained and rinsed
 - Lemon zest
 - 5 ml (1 tsp) lemon juice
 - 5 ml (1 tsp) Italian seasoning

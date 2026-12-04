@@ -1,15 +1,15 @@
-# Mac & Cheese (Gluten Free)
+# Stovetop Mac & Cheese
 
 ## Recipe Data
 
-- Tags: Pasta, Quick, Vegetarian, Gluten free
-- Image: /images/mac-and-cheese-gf.jpg
+- Tags: Pasta, Quick, Vegetarian, Vegan, Gluten free, Dairy free
+- Image: /images/mac-and-cheese.jpg
 - Emoji: 🧀
 - Serves: 6
 
 ## Description
 
-Creamy stovetop mac and cheese made with gluten-free pasta and flour.
+Creamy stovetop mac and cheese with a simple roux sauce, made gluten-free with GF pasta and flour, or dairy-free with rice or soy milk and Daiya cheddar.
 
 ## Cook Times
 
@@ -19,13 +19,24 @@ Total: 25 min
 
 ## Ingredients
 
+### Gluten free
+
 - 455 g (16 oz) gluten-free shells or elbow macaroni
 - 60 ml (4 tbsp) butter
 - 45 ml (3 tbsp) gluten-free flour
 - Milk (about 960 ml (4 cups))
 - 5 ml (1 tsp) salt
 - 1.25 ml (¼ tsp) nutmeg
-- 225 g (8 oz) shredded Cheddar cheese
+- 225 g (8 oz) shredded Cheddar cheese (or 455 g (16 oz) for extra cheesy)
+
+### Dairy free
+
+- 455 g (16 oz) shells or elbow macaroni (gluten-free if needed)
+- 30 ml (2 tbsp) dairy-free margarine
+- 30 ml (2 tbsp) flour (gluten-free if needed)
+- Rice milk, soy milk or plain almond milk
+- 1.25 ml (¼ tsp) nutmeg
+- 1 package Cheddar Daiya
 
 ## Method
 
@@ -36,16 +47,18 @@ Total: 25 min
 
 ### Directions
 
-1. Melt butter in pot
+1. Melt butter or margarine in pot
 2. Whisk in flour until smooth
 3. Slowly add milk, whisking each addition until smooth
 4. Stop adding milk when the texture is a little more watery than desired
 5. Stir in the nutmeg and salt
-6. Add the Cheddar by small handfuls, stirring constantly
+6. Add the cheese by small handfuls, stirring constantly
 7. Make sure each addition is melted in before adding more
 8. Once everything is smooth & creamy, stir in the pasta
-9. For extra-cheesy sauce, add another 225 g (8 oz) of Cheddar
-10. For a dairy-free option, substitute dairy-free margarine, plain almond milk, and Daiya Cheddar in the same amounts
+
+## Notes
+
+Nutrition is for the gluten-free version. The dairy-free version is about 490 kcal, 9 g protein, 80 g carbohydrates, 14 g fat and 4 g fiber per serving.
 
 ## Nutrition
 
